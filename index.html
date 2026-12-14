@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baltic Horizons | Travel &amp; Cultural Guide to Lithuania</title>
+    <meta name="description" content="Explore Lithuania's top destinations, cultural heritage, travel itineraries, photo gallery, and interactive trip planner.">
+    <meta name="keywords" content="Lithuania travel, Šiauliai, Vilnius, Trakai, Curonian Spit, Baltic tourism, travel guide">
+    <meta name="author" content="Arda Baran Demir">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Custom CSS3 Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand brand-title" href="#top">Baltic<span class="brand-highlight">Horizons</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#overview">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#multimedia">Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#planner">Trip Planner</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Semantic Header -->
+    <header id="top" class="hero-header text-center">
+        <div class="container">
+            <span class="hero-badge">Discover Northern Europe &bull; Lithuania Edition</span>
+            <h1 class="hero-title">Journey Through the Heart of the Baltics</h1>
+            <p class="lead mx-auto mb-4" style="max-width: 720px;">
+                From the historic Hill of Crosses in <span class="fw-bold text-info">Šiauliai</span> to the Baroque streets of
+                <span class="fw-bold text-info">Vilnius</span> and the golden sand dunes of the Curonian Spit.
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap no-print">
+                <a href="#planner" class="btn btn-primary-custom">Plan Your Trip</a>
+                <button type="button" id="printGuideBtn" class="btn btn-outline-light px-4 rounded-3">Print Travel Guide</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Semantic Content -->
+    <main class="container">
+
+        <!-- Section 1: Overview & Two Types of Lists -->
+        <section id="overview" class="mb-4">
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <article class="content-card h-100">
+                        <h2 class="section-heading">Why Visit Lithuania?</h2>
+                        <p>
+                            Situated along the southeastern shore of the Baltic Sea, Lithuania blends medieval castles,
+                            vast national parks, and vibrant university cities. Whether you are an exchange student or
+                            a cultural explorer, traveling across the country is affordable, safe, and welcoming.
+                        </p>
+                        <h3 class="h5 mt-4 mb-3">Essential Highlights (Unordered List)</h3>
+                        <ul class="custom-ul">
+                            <li><strong>UNESCO World Heritage:</strong> Vilnius Old Town and the Curonian Spit sand dunes.</li>
+                            <li><strong>Iconic Landmarks:</strong> The Hill of Crosses near Šiauliai and Trakai Island Castle.</li>
+                            <li><strong>Green Landscapes:</strong> Over 30% of the country is covered by lush pine and oak forests.</li>
+                            <li><strong>Student-Friendly Transit:</strong> Direct intercity buses and trains connecting every major hub.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="col-lg-5">
+                    <article class="content-card h-100">
+                        <h2 class="section-heading">3-Day Express Itinerary</h2>
+                        <p class="text-muted">Follow this recommended step-by-step route (Ordered List):</p>
+                        <ol class="custom-ol">
+                            <li><strong>Day 1 &ndash; Vilnius:</strong> Walk Gediminas Avenue, climb to Gediminas Tower, and explore Užupis.</li>
+                            <li><strong>Day 2 &ndash; Trakai &amp; Kaunas:</strong> Tour the red-brick lakeside castle in Trakai, then continue to Kaunas.</li>
+                            <li><strong>Day 3 &ndash; Šiauliai &amp; Nida:</strong> Visit the Hill of Crosses in the morning and watch sunset over the Baltic dunes.</li>
+                            <li><strong>Evening Wrap-Up:</strong> Taste traditional Lithuanian <em>Cepelinai</em> and <em>Šaltibarščiai</em>.</li>
+                        </ol>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Destinations Table -->
+        <section id="destinations" class="content-card">
+            <h2 class="section-heading">Top Destinations &amp; Travel Metrics</h2>
+            <p class="text-muted mb-3">Compare key Lithuanian cities by region, signature attraction, and average daily budget.</p>
+            <div class="table-responsive table-wrapper">
+                <table class="table custom-table align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">City / Region</th>
+                            <th scope="col">Signature Landmark</th>
+                            <th scope="col">Recommended Stay</th>
+                            <th scope="col">Est. Daily Budget</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Vilnius</strong></td>
+                            <td>Vilnius Old Town &amp; Cathedral Square</td>
+                            <td>2 &ndash; 3 Days</td>
+                            <td>&euro;45 &ndash; &euro;70</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Šiauliai</strong></td>
+                            <td>Hill of Crosses &amp; Lake Talkša</td>
+                            <td>1 &ndash; 2 Days</td>
+                            <td>&euro;30 &ndash; &euro;50</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Trakai</strong></td>
+                            <td>Trakai Island Castle on Lake Galvė</td>
+                            <td>1 Day (Day Trip)</td>
+                            <td>&euro;35 &ndash; &euro;55</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Klaipėda &amp; Nida</strong></td>
+                            <td>Curonian Spit &amp; Parnidis Dune</td>
+                            <td>2 Days</td>
+                            <td>&euro;50 &ndash; &euro;80</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 3: Audio & Video Multimedia -->
+        <section id="multimedia" class="content-card media-section">
+            <h2 class="section-heading">Audio &amp; Video Experience</h2>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <article>
+                        <h3 class="h5 mb-2">Baltic Ambient Soundscape (HTML5 Audio)</h3>
+                        <p class="text-muted small">
+                            Listen to a relaxing Nordic chime and coastal audio preview while planning your journey.
+                        </p>
+                        <audio controls class="w-100 mt-2">
+                            <source src="assets/ambient-guide.wav" type="audio/wav">
+                            Your browser does not support the HTML5 audio element.
+                        </audio>
+                    </article>
+                </div>
+                <div class="col-lg-6">
+                    <article>
+                        <h3 class="h5 mb-2">Scenic Baltic Coastline Preview (HTML5 Video)</h3>
+                        <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm">
+                            <video controls poster="assets/gallery-1.jpg">
+                                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                                Your browser does not support the HTML5 video tag.
+                            </video>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Interactive Picture Gallery with Pagination -->
+        <section id="gallery" class="content-card">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                <h2 class="section-heading mb-0">Lithuania Picture Gallery</h2>
+                <nav aria-label="Gallery pagination">
+                    <ul id="galleryPagination" class="pagination custom-pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#gallery" data-page="all">All</a></li>
+                        <li class="page-item"><a class="page-link" href="#gallery" data-page="1">Page 1</a></li>
+                        <li class="page-item"><a class="page-link" href="#gallery" data-page="2">Page 2</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <p class="text-muted mb-4">Click any destination card to inspect it in full-screen preview or filter pages using the pagination controls.</p>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 gallery-card-col" data-gallery-page="1">
+                    <figure class="gallery-item mb-0" data-title="Curonian Spit &amp; Nida Dunes" data-desc="Golden sand dunes separating the Curonian Lagoon from the Baltic Sea.">
+                        <img src="assets/gallery-1.jpg" alt="Curonian Spit and Baltic Coast">
+                        <figcaption class="gallery-caption">1. Curonian Spit &amp; Nida</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6 col-lg-3 gallery-card-col" data-gallery-page="1">
+                    <figure class="gallery-item mb-0" data-title="Hill of Crosses - Šiauliai" data-desc="An iconic symbol of Lithuanian heritage and endurance located near Šiauliai.">
+                        <img src="assets/gallery-2.jpg" alt="Hill of Crosses in Siauliai">
+                        <figcaption class="gallery-caption">2. Hill of Crosses (Šiauliai)</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6 col-lg-3 gallery-card-col" data-gallery-page="2">
+                    <figure class="gallery-item mb-0" data-title="Vilnius Old Town" data-desc="One of Northern Europe's largest surviving medieval old towns.">
+                        <img src="assets/gallery-3.jpg" alt="Vilnius Old Town Architecture">
+                        <figcaption class="gallery-caption">3. Vilnius Old Town</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6 col-lg-3 gallery-card-col" data-gallery-page="2">
+                    <figure class="gallery-item mb-0" data-title="Trakai Island Castle" data-desc="A 14th-century Gothic fortress situated on an island in Lake Galvė.">
+                        <img src="assets/gallery-4.jpg" alt="Trakai Island Castle">
+                        <figcaption class="gallery-caption">4. Trakai Island Castle</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Interactive Form with Data Verification -->
+        <section id="planner" class="content-card">
+            <h2 class="section-heading">Custom Trip Inquiry &amp; Verification Form</h2>
+            <p class="text-muted mb-4">Complete the form below. All inputs are validated in real time using HTML5 constraints and JavaScript verification.</p>
+
+            <form id="travelInquiryForm" class="row g-3 needs-validation" novalidate>
+                <div class="col-md-6">
+                    <label for="fullName" class="form-label fw-semibold">Full Name *</label>
+                    <input type="text" class="form-control" id="fullName" placeholder="e.g., Arda Baran Demir" required minlength="3">
+                    <div class="invalid-feedback">Please enter your full name (minimum 3 characters).</div>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="emailAddress" class="form-label fw-semibold">Email Address *</label>
+                    <input type="email" class="form-control" id="emailAddress" placeholder="name@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="destinationSelect" class="form-label fw-semibold">Primary Destination *</label>
+                    <select class="form-select" id="destinationSelect" required>
+                        <option value="" selected disabled>Choose a city...</option>
+                        <option value="Šiauliai">Šiauliai &amp; Hill of Crosses</option>
+                        <option value="Vilnius">Vilnius Old Town</option>
+                        <option value="Trakai">Trakai Island Castle</option>
+                        <option value="Nida">Curonian Spit (Nida)</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a destination.</div>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="travelDate" class="form-label fw-semibold">Arrival Date *</label>
+                    <input type="date" class="form-control" id="travelDate" required>
+                    <div class="invalid-feedback">Please choose a valid upcoming date.</div>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="travelersCount" class="form-label fw-semibold">Number of Travelers (1&ndash;10) *</label>
+                    <input type="number" class="form-control" id="travelersCount" min="1" max="10" value="2" required>
+                    <div class="invalid-feedback">Please enter a number between 1 and 10.</div>
+                </div>
+
+                <div class="col-12">
+                    <label for="tripNotes" class="form-label fw-semibold">Special Requests or Interests</label>
+                    <textarea class="form-control" id="tripNotes" rows="3" placeholder="Tell us about museum passes, dietary preferences, or student discounts..."></textarea>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                        <label class="form-check-label" for="termsCheck">
+                            I confirm that the travel information entered above is accurate. *
+                        </label>
+                        <div class="invalid-feedback">You must confirm before submitting.</div>
+                    </div>
+                </div>
+
+                <div class="col-12 mt-3">
+                    <button class="btn btn-primary-custom" type="submit">Verify &amp; Submit Inquiry</button>
+                </div>
+            </form>
+
+            <div id="formResultAlert" class="d-none" role="alert"></div>
+        </section>
+
+    </main>
+
+    <!-- Bootstrap Modal for Lightbox Gallery -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 overflow-hidden">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title" id="galleryModalLabel">Destination Preview</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <img id="galleryModalImage" src="assets/gallery-1.jpg" alt="Preview" class="w-100">
+                    <p id="galleryModalDesc" class="p-3 mb-0 text-dark"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Semantic Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                    <span class="fw-bold text-white">BalticHorizons</span> &mdash; Web Design Final Project &copy; 2026
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <span>Created by <strong>Arda Baran Demir</strong> &bull; W3C HTML5 &amp; CSS3 Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
